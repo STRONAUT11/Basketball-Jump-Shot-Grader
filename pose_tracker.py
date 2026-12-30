@@ -39,7 +39,7 @@ def track_pose(video_path, shooting_hand, model_path="pose_landmarker_lite.task"
     output_path = "annotated_video.mp4"
     width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
     height = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
-    fourcc = cv2.VideoWriter_fourcc(*"avc1")
+    fourcc = cv2.VideoWriter_fourcc(*"mp4v")
     out = cv2.VideoWriter(output_path, fourcc, fps, (width, height))
     print("Video writer opened:", out.isOpened())
     frame_idx = 0
