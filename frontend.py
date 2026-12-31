@@ -1018,7 +1018,7 @@ def render_video_card(results):
         )
         return
     try:
-        st.video(str(path))
+        st.video(path.read_bytes(), format="video/mp4")
         st.caption("The backend draws the tracked arm and leg lines and writes the frame form score at the top left.")
         st.download_button(
             "Download annotated video",
